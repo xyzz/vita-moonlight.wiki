@@ -13,6 +13,9 @@ all values must be hex values. please refer [vita.conf][vita-conf]
 | 40000X  | analog (0: left-x, 1: left-y, 2: right-x, 3: right-y, 4: left-clk, 5: right-clk) |
 | 50025X  | back screen (8: top-left, 9: top-right, a: bottom-left, b: bottom-right)         |
 
+* 000000 ~ 4FFFFF can use special buttons of moonlight.conf
+* 300000 ~ 5FFFFF can use vita.conf
+
 [me-mappings]: https://github.com/irtimmer/moonlight-embedded/tree/master/mappings
 [vita-conf]: https://github.com/xyzz/vita-moonlight/blob/vita/mappings/vita.conf
 [gamepad]: https://github.com/vitasdk/vita-headers/blob/06c0dc6/include/psp2/ctrl.h#L31-L47
