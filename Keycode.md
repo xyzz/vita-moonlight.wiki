@@ -12,10 +12,6 @@ all values must be hex values. please refer [vita.conf][vita-conf]
 | 3XXXXX  | [gamepad][] inputs                                                               |
 | 40000X  | analog (0: left-x, 1: left-y, 2: right-x, 3: right-y, 4: left-clk, 5: right-clk) |
 | 50025X  | back screen (8: top-left, 9: top-right, a: bottom-left, b: bottom-right)         |
-| 500259  | back screen top-right                                                            |
-| 50025a  | back screen bottom-left                                                          |
-| 50025b  | back screen bottom-right                                                         |
-
 
 [me-mappings]: https://github.com/irtimmer/moonlight-embedded/tree/master/mappings
 [vita-conf]: https://github.com/xyzz/vita-moonlight/blob/vita/mappings/vita.conf
