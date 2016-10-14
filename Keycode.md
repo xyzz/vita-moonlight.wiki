@@ -4,14 +4,14 @@ But we use another code value ranges. Because Vita has limited input methods, bu
 
 all values must be hex values. please refer [vita.conf][vita-conf]
 
-| KEYCODE | VALUE                                                                            |
-|---------|----------------------------------------------------------------------------------|
-| 0FFFFF  | keyboard inputs                                                                  |
-| 100000  | pause stream                                                                     |
-| 20000X  | mouse buttons (1: left, 2: middle, 3: right)                                     |
-| 3XXXXX  | [gamepad][] inputs                                                               |
-| 40000X  | analog (0: left-x, 1: left-y, 2: right-x, 3: right-y, 4: left-clk, 5: right-clk) |
-| 50025X  | back screen (8: top-left, 9: top-right, a: bottom-left, b: bottom-right)         |
+| KEYCODE | VALUE                                                                              |
+|---------|------------------------------------------------------------------------------------|
+| 0FFFFF  | keyboard inputs                                                                    |
+| 100000  | pause stream                                                                       |
+| 20000X  | mouse buttons (1: left, 2: middle, 3: right)                                       |
+| 3XXXXX  | [gamepad][] inputs                                                                 |
+| 40000X  | analog (0: left-x, 1: left-y, 2: right-x, 3: right-y, 4: left-trig, 5: right-trig) |
+| 5000XX  | touches (01/02/04/08: back NW/NE/SW/SE, 10/20/40/80: front NW/NE/SW/SE)            |
 
 * 000000 ~ 4FFFFF can use special buttons of moonlight.conf
 * 300000 ~ 5FFFFF can use vita.conf
