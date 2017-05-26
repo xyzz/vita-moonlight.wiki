@@ -6,7 +6,7 @@ Many issues related NVIDIA GameStream's limitations, please check [GeForce forum
 Most games can works controller if they support that. But very limited games cannot work on the stream.
 But NVIDIA GameStream only support `xinput`, but these games only support `DirectInput`.
 
-Relasted:
+Related:
 - Control for games that use directinput instead of xinput [#][1-1]
 - Why do some games not detect the controller? [#][1-2]
 - No controls on some games? [#74][#74]
